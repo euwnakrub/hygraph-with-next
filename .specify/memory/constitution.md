@@ -1,50 +1,73 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: Initial → 1.0.0
+- New constitution creation with clean code and UX principles
+- Explicitly excludes all testing requirements per user specification
+- Technology stack: Next.js 15.5.4, Tailwind CSS 4, React 19.1.0
+- Templates requiring review: ✅ plan-template.md, spec-template.md, tasks-template.md, agent-file-template.md
+-->
+
+# Hygraph with Next Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Clean, Simple Code (NON-NEGOTIABLE)
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+All code MUST prioritize clarity and simplicity over cleverness or optimization. Every function, component, and module must have a single, clear purpose. Complex logic must be broken down into smaller, readable functions with descriptive names. No nested ternaries, no overly clever one-liners, no premature optimization. Code reviews must reject complexity that cannot be understood at first glance.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+**Rationale**: Simple code reduces bugs, improves maintainability, and enables faster development velocity without the overhead of testing.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### II. Clean, Simple UX (NON-NEGOTIABLE)
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+User interfaces MUST be intuitive and minimal. Every user interaction must have a clear purpose and predictable outcome. Visual hierarchy must guide users naturally through workflows. No feature creep, no unnecessary animations, no confusing navigation patterns. Each page should accomplish one primary task effectively.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+**Rationale**: Simple UX reduces user confusion, increases adoption, and eliminates the need for extensive user testing or documentation.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### III. No Testing Whatsoever (NON-NEGOTIABLE)
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+This project explicitly prohibits ALL forms of testing: no unit tests, no integration tests, no end-to-end tests, no test utilities, no testing frameworks. Code quality is maintained through simple design, clear code, and manual verification only. Any testing-related dependencies or code will be rejected.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+**Rationale**: Testing adds complexity and development overhead. Clean, simple code combined with manual verification is sufficient for this project's needs.
+
+### IV. Current Technology Stack
+
+MUST use Next.js 15.5.4, React 19.1.0, and Tailwind CSS 4 as specified in package.json. No outdated patterns, no legacy compatibility code. Leverage the latest features and best practices from these current versions. Framework updates must be evaluated and adopted promptly when they maintain simplicity principles.
+
+**Rationale**: Current technology versions provide the best developer experience, performance, and community support without legacy baggage.
+
+### V. Minimal Dependencies
+
+Dependencies must be justified and minimal. Prefer native solutions over third-party libraries when possible. Each new dependency must solve a significant problem that cannot be addressed with simple custom code. Regular dependency audits to remove unused or redundant packages.
+
+**Rationale**: Fewer dependencies reduce security risks, bundle size, and maintenance overhead while keeping the codebase simple and controllable.
+
+## Technology Constraints
+
+All development must use the following technology stack:
+
+- **Frontend Framework**: Next.js 15.5.4 with App Router
+- **React**: Version 19.1.0
+- **Styling**: Tailwind CSS 4 with PostCSS
+- **JavaScript**: Modern ES2024+ features, no TypeScript complexity
+- **Build Tool**: Next.js with Turbopack for development and production builds
+- **Linting**: ESLint with Next.js configuration, focusing on code clarity
+
+No additional frameworks, no state management libraries unless absolutely necessary, no utility libraries that can be replaced with simple custom functions.
+
+## Development Workflow
+
+All development must follow these practices:
+
+- **Manual Verification**: Every feature must be manually tested in the browser before consideration complete
+- **Code Reviews**: Focus on simplicity, readability, and adherence to UX principles
+- **Documentation**: Clear README updates for any new features or setup changes
+- **Version Control**: Clean commit messages that describe the user-facing change
+- **Performance**: Manual performance checks using browser dev tools, no automated performance testing
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices and decisions. Any deviation from these principles requires explicit justification and documentation of why the deviation serves the project's core goals of simplicity.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All code changes must demonstrate compliance with clean code and UX principles. Complexity must be justified by significant user value. No testing infrastructure may be introduced under any circumstances.
+
+**Version**: 1.0.0 | **Ratified**: 2025-09-27 | **Last Amended**: 2025-09-27
