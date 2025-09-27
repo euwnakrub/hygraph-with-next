@@ -1,0 +1,25 @@
+# hygraph-with-next Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2025-09-27
+
+## Active Technologies
+- JavaScript ES2024+ with Next.js 15.5.4, React 19.1.0 + shadcn/ui components, Tailwind CSS 4 with @theme directive, Radix UI primitives (001-create-blog-layout)
+
+## Project Structure
+```
+backend/
+frontend/
+tests/
+```
+
+## Commands
+npm test; npm run lint
+
+## Code Style
+JavaScript ES2024+ with Next.js 15.5.4, React 19.1.0: Follow standard conventions
+
+## Recent Changes
+- 001-create-blog-layout: Added JavaScript ES2024+ with Next.js 15.5.4, React 19.1.0 + shadcn/ui components, Tailwind CSS 4 with @theme directive, Radix UI primitives
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->
