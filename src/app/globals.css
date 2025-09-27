@@ -43,8 +43,6 @@
 
 /* Reset and base styles */
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
@@ -72,27 +70,38 @@ h6 {
 }
 
 h1 {
-  font-size: 2.5rem;
+  font-size: 1.875rem; /* 30px - reduced from 40px */
 }
 
 h2 {
-  font-size: 2rem;
+  font-size: 1.5rem; /* 24px - reduced from 32px */
 }
 
 h3 {
-  font-size: 1.75rem;
+  font-size: 1.25rem; /* 20px - reduced from 28px */
 }
 
 h4 {
-  font-size: 1.5rem;
+  font-size: 1.125rem; /* 18px - reduced from 24px */
 }
 
 h5 {
-  font-size: 1.25rem;
+  font-size: 1rem; /* 16px - reduced from 20px */
 }
 
 h6 {
-  font-size: 1.125rem;
+  font-size: 0.875rem; /* 14px - reduced from 18px */
+}
+
+p {
+  margin-bottom: 1rem; /* 16px bottom margin for paragraphs */
+  line-height: 1.6; /* Improved readability */
+}
+
+/* Larger spacing for main headings */
+
+h2 {
+  margin-bottom: 1.25rem; /* 20px for h2 */
 }
 
 /* Layout utilities */
@@ -169,6 +178,86 @@ h6 {
   color: theme(colors.gray.400);
 }
 
+/* Blog List Section Styling */
+.blog-list-section {
+  margin-top: 3rem;
+}
+
+.blog-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* BlogCard title override - needs higher specificity than h3 rule */
+.blog-card-title {
+  font-size: 1.125rem !important; /* text-lg equivalent */
+}
+
+/* BlogCard gradient border effect - left and bottom meeting at corner */
+.blog-card-gradient-border {
+  position: relative;
+  border-radius: 12px;
+}
+
+/* Bottom border */
+.blog-card-gradient-border::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    #2563eb 0%,
+    #4f46e5 5%,
+    rgba(255, 255, 255, 0.2) 10%,
+    transparent 10%
+  );
+  border-radius: 0 0 12px 12px;
+  pointer-events: none;
+}
+
+/* Left border */
+.blog-card-gradient-border::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  background: linear-gradient(
+    to top,
+    #2563eb 0%,
+    #4f46e5 10%,
+    rgba(255, 255, 255, 0.2) 25%,
+    transparent 25%
+  );
+  border-radius: 12px 0 0 12px;
+  pointer-events: none;
+}
+
+/* BlogCard responsive adjustments */
+@media (max-width: 768px) {
+  .blog-list-section {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  /* Mobile stacking for blog cards */
+  .blog-list-container article {
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .blog-list-container article img {
+    width: 100% !important;
+    height: 12rem !important;
+    object-fit: cover;
+  }
+}
+
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .site-title {
@@ -180,18 +269,18 @@ h6 {
   }
 
   h1 {
-    font-size: 2rem;
+    font-size: 1.5rem; /* 24px - reduced from 32px */
   }
 
   h2 {
-    font-size: 1.75rem;
+    font-size: 1.25rem; /* 20px - reduced from 28px */
   }
 
   h3 {
-    font-size: 1.5rem;
+    font-size: 1.125rem; /* 18px - reduced from 24px */
   }
 
   h4 {
-    font-size: 1.25rem;
+    font-size: 1rem; /* 16px - reduced from 20px */
   }
 }

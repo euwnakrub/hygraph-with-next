@@ -4,6 +4,8 @@ Auto-generated from all feature plans. Last updated: 2025-09-27
 
 ## Active Technologies
 - JavaScript ES2024+ with Next.js 15.5.4, React 19.1.0 + shadcn/ui components, Tailwind CSS 4 with @theme directive, Radix UI primitives (001-create-blog-layout)
+- JavaScript ES2024+ with Next.js 15.5.4, React 19.1.0 + No additional dependencies beyond existing stack (Next.js, React, Tailwind CSS 4) (002-blog-list-template)
+- Local state (useState) with dummy blog data (002-blog-list-template)
 
 ## Project Structure
 ```
@@ -19,6 +21,7 @@ npm test; npm run lint
 JavaScript ES2024+ with Next.js 15.5.4, React 19.1.0: Follow standard conventions
 
 ## Recent Changes
+- 002-blog-list-template: Added JavaScript ES2024+ with Next.js 15.5.4, React 19.1.0 + No additional dependencies beyond existing stack (Next.js, React, Tailwind CSS 4)
 - 001-create-blog-layout: Added JavaScript ES2024+ with Next.js 15.5.4, React 19.1.0 + shadcn/ui components, Tailwind CSS 4 with @theme directive, Radix UI primitives
 
 <!-- MANUAL ADDITIONS START -->
