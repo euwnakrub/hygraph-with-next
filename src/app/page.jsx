@@ -1,25 +1,19 @@
-'use client';
+'use client'
 
-import { useState } from 'react';
-import BlogCard from './components/BlogCard';
+import { useState } from 'react'
+import PostCard from '../components/PostCard'
 
 export default function HomePage() {
-  const [blogPosts, setBlogPosts] = useState([
+  // dummy blog post data
+  const [posts, setPosts] = useState([
     {
       id: 1,
-      title: "Building Modern Web Applications with Next.js",
-      summary: "Explore the latest features and best practices for creating fast, scalable web applications using Next.js 15 and React 19.",
+      title: "10 Overpowered Elden Ring Builds",
+      summary: "Discover some of the most powerful and unique character builds in Elden Ring that can help you dominate your enemies and explore the Lands Between with ease.",
+      thumbnailUrl: 'https://placehold.co/150x150',
+      readMoreUrl: '/blog/some-slug'
     },
-  ]);
-
-  // Process blog data for BlogCard components
-  const processedBlogs = blogPosts.map(post => ({
-    id: post.id,
-    title: post.title,
-    summary: post.summary.substring(0, 150).trim() + '...',
-    thumbnailUrl: post.thumbnailUrl || 'https://placehold.co/150x150',
-    readMoreUrl: `/blog/${post.slug}`
-  }));
+  ])
 
   return (
     <div className="homepage-container">
@@ -32,14 +26,14 @@ export default function HomePage() {
       
       <section className="homepage-blog-section">
         <div className="homepage-blog-container">
-          {processedBlogs.map(blog => (
-            <BlogCard
-              key={blog.id}
-              {...blog}
+          {posts.map(post => (
+            <PostCard
+              key={post.id}
+              {...post}
             />
           ))}
         </div>
       </section>
     </div>
-  );
+  )
 }

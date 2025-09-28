@@ -1,10 +1,8 @@
 export default function BlogDetailsPage({ params }) {
-  
-
-  // Dummy recent blog posts for sidebar
+  // dummy recent blog posts for sidebar
   const recentPosts = [
-    { id: 2, title: "Building Responsive Layouts with CSS Grid", slug: "css-grid-layouts" },
-    { id: 3, title: "State Management in React Applications", slug: "react-state-management" },
+    { id: 2, title: "10 Reasons to Play Elden Ring", slug: "elden-ring-reasons" },
+    { id: 3, title: "All Mario Kart Tracks Ranked", slug: "mario-kart-tracks" },
   ];
 
   return (

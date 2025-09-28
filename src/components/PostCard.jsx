@@ -1,6 +1,6 @@
 import GradientButton from './GradientButton';
 
-export default function BlogCard({ id, title, summary, thumbnailUrl, readMoreUrl }) {
+export default function PostCard({ id, title, summary, thumbnailUrl, readMoreUrl }) {
   return (
     <article className="blog-card-gradient-border blog-card">
       <img 
