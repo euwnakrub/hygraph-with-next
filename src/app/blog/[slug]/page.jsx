@@ -5,10 +5,6 @@ export default function BlogDetailsPage({ params }) {
   const recentPosts = [
     { id: 2, title: "Building Responsive Layouts with CSS Grid", slug: "css-grid-layouts" },
     { id: 3, title: "State Management in React Applications", slug: "react-state-management" },
-    { id: 4, title: "Optimizing Web Performance with Next.js", slug: "nextjs-performance" },
-    { id: 5, title: "Creating Custom Hooks in React", slug: "custom-react-hooks" },
-    { id: 6, title: "Advanced TypeScript Patterns", slug: "typescript-patterns" },
-    { id: 7, title: "Modern CSS Techniques and Best Practices", slug: "modern-css-techniques" }
   ];
 
   return (
