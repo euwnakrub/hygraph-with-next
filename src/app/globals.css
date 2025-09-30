@@ -131,6 +131,7 @@ h2 {
   display: flex;
   align-items: center;
   padding: 1rem 0;
+  justify-content: space-between;
 }
 
 .site-title {
@@ -381,19 +382,14 @@ h2 {
   }
 }
 
-/* Homepage Styles */
-.homepage-container {
-  /* No specific container needed - uses main layout */
-}
-
-.homepage-title {
+.page-title {
   font-size: 1.875rem; /* text-3xl */
   font-weight: 700; /* font-bold */
   color: theme(colors.gray.900);
   margin-bottom: 1.5rem; /* mb-6 */
 }
 
-.homepage-description {
+.page-description {
   color: theme(colors.gray.600);
   font-size: 1.125rem; /* text-lg */
 }
@@ -429,7 +425,8 @@ h2 {
   gap: 1rem; /* gap-4 */
   padding: 1rem; /* p-4 */
   border: 0;
-  background-color: transparent;
+  margin: 20px 0;
+  border-radius: 0;
 }
 
 .blog-card-image {
@@ -468,10 +465,6 @@ h2 {
   padding: 0;
 }
 
-.blog-card-button {
-  align-self: flex-start; /* self-start */
-}
-
 /* GradientButton Styles */
 .gradient-button {
   display: inline-flex;
@@ -492,6 +485,7 @@ h2 {
   text-decoration: none;
   cursor: pointer;
   border: none;
+  align-self: flex-start;
 }
 
 .gradient-button:hover {

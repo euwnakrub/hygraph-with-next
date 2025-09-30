@@ -9,6 +9,11 @@ export default function Header() {
             <h1 className="site-title">GameZone</h1>
             <span className="tagline">The Ultimate Gaming Blog</span>
           </Link>
+          <nav>
+            <Link href="/about">
+              About
+            </Link>
+          </nav>
         </div>
       </div>
     </header>
