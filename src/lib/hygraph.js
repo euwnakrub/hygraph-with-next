@@ -5,15 +5,5 @@ const hygraphClient = Graffle
   .transport({ url: process.env.HYGRAPH_ENDPOINT })
 
 export const QUERIES = {
-  aboutPage: hygraphClient.gql`
-    query AboutPage {
-      page(where: {slug: "about"}) {
-        content {
-          html
-        }
-        title
-        summary
-      }
-    }
-  `
+
 }
