@@ -10,7 +10,6 @@ export const QUERIES = {
       page(where: {slug: "about"}) {
         content {
           html
-          raw
         }
         title
         summary
