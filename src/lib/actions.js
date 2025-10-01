@@ -11,9 +11,7 @@ export async function getAboutPage() {
 export async function getPosts(cursor = null) {
   const res = await QUERIES.posts.send({ cursor })
 
-  const { posts, pageInfo } = res.postsConnection
-
-  return { posts, pageInfo }
+  return res.posts
 }
 
 export async function getPostBySlug(slug) {

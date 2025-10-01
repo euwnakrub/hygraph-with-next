@@ -2,7 +2,7 @@ import PostList from '@/components/PostList'
 import { getPosts } from '@/lib/actions'
 
 export default async function HomePage() {
-  const { posts } = await getPosts()
+  const posts = await getPosts()
 
   return (
     <div>

@@ -11,7 +11,7 @@ export default function PostList({ initialPosts }) {
 
   return (
     <div>
-      {posts.map(({ post }) => (
+      {posts.map((post) => (
         <article key={post.slug} className="blog-card-gradient-border blog-card">
           <Image
             src="https://placehold.co/150x150"

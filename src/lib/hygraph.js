@@ -21,23 +21,11 @@ export const QUERIES = {
     }
   `,
   posts: hygraphClient.gql`
-    query Posts($cursor: String) {
-      postsConnection(orderBy: publishedAt_DESC, first: 3, after: $cursor) {
-        posts: edges {
-          cursor
-          post: node {
-            slug
-            summary
-            title
-            content {
-              html
-            }
-          }
-        }
-        pageInfo {
-          endCursor
-          hasNextPage
-        }
+    query Posts {
+      posts(orderBy: publishedAt_DESC) {
+        slug
+        summary
+        title
       }
     }
   `,
