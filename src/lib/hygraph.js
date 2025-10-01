@@ -37,10 +37,6 @@ export const QUERIES = {
             slug
             summary
             title
-            thumbnail {
-              altText
-              url
-            }
             content {
               html
             }

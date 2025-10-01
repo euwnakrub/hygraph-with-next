@@ -1,10 +1,11 @@
 "use client"
 
 import { useState } from 'react'
+import { getPosts } from '@/lib/actions'
 
 // components
 import GradientButton from './GradientButton'
-import { getPosts } from '@/lib/actions'
+import Image from 'next/image'
 
 export default function PostList({ initialPosts, initialPageInfo }) {
   const [posts, setPosts] = useState(initialPosts)
@@ -21,8 +22,10 @@ export default function PostList({ initialPosts, initialPageInfo }) {
     <div>
       {posts.map(({ post }) => (
         <article key={post.slug} className="blog-card-gradient-border blog-card">
-          <img 
-            src={post.thumbnail?.url || "https://placehold.co/150x150"} 
+          <Image
+            src="https://placehold.co/150x150"
+            width={150}
+            height={150}
             alt={`Thumbnail for ${post.title}`}
             className="blog-card-image"
           />

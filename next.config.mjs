@@ -1,12 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    dangerouslyAllowSVG: true,
     remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**.graphassets.com',
-      },
+      new URL('https://placehold.co/150x150'),
     ]
   },
 }
