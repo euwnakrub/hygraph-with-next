@@ -13,9 +13,3 @@ export async function getPosts(cursor = null) {
 
   return res.posts
 }
-
-export async function getPostBySlug(slug) {
-  const res = await QUERIES.postBySlug.send({ slug })
-
-  return res.post
-}
