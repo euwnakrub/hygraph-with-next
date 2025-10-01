@@ -1,22 +1,13 @@
 "use client"
 
 import { useState } from 'react'
-import { getPosts } from '@/lib/actions'
 
 // components
 import GradientButton from './GradientButton'
 import Image from 'next/image'
 
-export default function PostList({ initialPosts, initialPageInfo }) {
+export default function PostList({ initialPosts }) {
   const [posts, setPosts] = useState(initialPosts)
-  const [pageInfo, setPageInfo] = useState(initialPageInfo)
-
-  const handleClick = async () => {
-    const data = await getPosts(pageInfo.endCursor)
-
-    setPosts((oldPosts) => [...oldPosts, ...data.posts])
-    setPageInfo(data.pageInfo)
-  }
 
   return (
     <div>
@@ -44,14 +35,13 @@ export default function PostList({ initialPosts, initialPageInfo }) {
         </article>
       ))}
       
-      {pageInfo.hasNextPage && (
-        <div className="text-center mt-8">
-          <button 
-            onClick={handleClick}
-            className="py-2 px-4 bg-gray-200 rounded-sm cursor-pointer"
-          >Load More...</button>
-        </div>
-      )}
+      
+      <div className="text-center mt-8">
+        <button 
+          className="py-2 px-4 bg-gray-200 rounded-sm cursor-pointer"
+        >Load More...</button>
+      </div>
+      
     </div>
   );
 }
