@@ -7,9 +7,3 @@ export async function getAboutPage() {
 
   return res.page
 }
-
-export async function getPosts(cursor = null) {
-  const res = await QUERIES.posts.send({ cursor })
-
-  return res.posts
-}

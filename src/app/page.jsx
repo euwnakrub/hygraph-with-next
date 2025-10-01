@@ -1,8 +1,6 @@
 import PostList from '@/components/PostList'
-import { getPosts } from '@/lib/actions'
 
 export default async function HomePage() {
-  const posts = await getPosts()
 
   return (
     <div>
@@ -16,7 +14,7 @@ export default async function HomePage() {
       <section className="homepage-blog-section">
         <div className="homepage-blog-container">
           <PostList 
-            initialPosts={posts}
+            initialPosts={[]} 
           />
         </div>
       </section>

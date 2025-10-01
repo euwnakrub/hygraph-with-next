@@ -12,20 +12,20 @@ export default function PostList({ initialPosts }) {
   return (
     <div>
       {posts.map((post) => (
-        <article key={post.slug} className="blog-card-gradient-border blog-card">
+        <article key="POST SLUG" className="blog-card-gradient-border blog-card">
           <Image
             src="https://placehold.co/150x150"
             width={150}
             height={150}
-            alt={`Thumbnail for ${post.title}`}
+            alt={`Thumbnail for POST TITLE`}
             className="blog-card-image"
           />
           <div className="blog-card-content">
             <h3 className="blog-card-title">
-              {post.title}
+              POST TITLE
             </h3>
             <p className="blog-card-summary">
-              {post.summary}
+              POST SUMMARY
             </p>
 
             <GradientButton href={`/blog/${post.slug}`} className="blog-card-button">
