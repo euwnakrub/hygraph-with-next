@@ -16,12 +16,6 @@ export async function getPosts(cursor = null) {
   return { posts, pageInfo }
 }
 
-export async function getPostsByAuthor(name) {
-  const res = await QUERIES.postsByAuthor.send({ name })
-
-  return res.posts
-}
-
 export async function getPostBySlug(slug) {
   const res = await QUERIES.postBySlug.send({ slug })
 

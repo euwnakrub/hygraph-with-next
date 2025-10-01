@@ -5,14 +5,6 @@ const hygraphClient = Graffle
   .transport({ url: process.env.HYGRAPH_ENDPOINT })
 
 export const QUERIES = {
-  postsByAuthor: hygraphClient.gql`
-    query PostsByAuthor($name: String!) {
-      posts(where: {createdBy: {name: $name}}) {
-        slug
-        title
-      }
-    }
-  `,
   postBySlug: hygraphClient.gql`
     query PostBySlug($slug: String!) {
       post(where: {slug: $slug}) {

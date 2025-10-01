@@ -1,11 +1,10 @@
-import { getPostBySlug, getPostsByAuthor } from "@/lib/actions"
+import { getPostBySlug } from "@/lib/actions"
 import { RichText } from "@graphcms/rich-text-react-renderer"
 
 export default async function BlogDetailsPage({ params }) {
   const { slug } = await params
 
   const { title, summary, content, createdBy } = await getPostBySlug(slug)
-  const posts = await getPostsByAuthor(createdBy.name)
 
   return (
     <div className="blog-details-container">
@@ -36,15 +35,7 @@ export default async function BlogDetailsPage({ params }) {
           <div className="sidebar-card">
             <h3 className="sidebar-title">More Posts by {createdBy.name}</h3>
             <div className="sidebar-links">
-              {posts.map((post) => (
-                <a
-                  key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  className="sidebar-link"
-                >
-                  {post.title}
-                </a>
-              ))}
+              <p>add more author posts here</p>
             </div>
           </div>
         </div>
