@@ -1,4 +1,6 @@
+import { RichText } from "@graphcms/rich-text-react-renderer";
 import { getAboutPage } from "@/lib/action";
+import Link from "next/link";
 
 export default async function AboutPage() {
   const { title, content } = await getAboutPage();
@@ -7,7 +9,41 @@ export default async function AboutPage() {
     <div>
       <h1 className="page-title">{title}</h1>
       <section className="page-content">
-        <div dangerouslySetInnerHTML={{ __html: content.html }}></div>
+        <RichText
+          content={content.raw}
+          renderers={{
+            h3: ({ children }) => (
+              <h3 className="my-6 pb-4 border-b-1 border-gray-200">
+                {children}
+              </h3>
+            ),
+            blockquote: ({ children }) => (
+              <blockquote className="mx-12 my-8 pl-4 py-2 border-l-4 border-gray-400">
+                {children}
+              </blockquote>
+            ),
+            a: ({ children, href }) => {
+              if (href.startsWith("http"))
+                return (
+                  <a
+                    href={href}
+                    target="_blank"
+                    className="text-indigo-500 hover:text-indigo-400 underline"
+                  >
+                    {children}
+                  </a>
+                );
+              return (
+                <Link
+                  href={href}
+                  className="text-indigo-500 hover:text-indigo-400 underline"
+                >
+                  {children}
+                </Link>
+              );
+            },
+          }}
+        />
       </section>
     </div>
   );
